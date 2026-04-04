@@ -1,9 +1,24 @@
 import { createBrowserRouter } from "react-router";
+import MainLayout from "../components/layouts/MainLayout";
+import Home from "../pages/Home";
+import AuthLayout from "../components/layouts/AuthLayout";
+import About from "../pages/About";
 
 export const root = createBrowserRouter([
     {
         path: '/',
-        element: <h1 className="text-fuchsia-500">Home</h1>
+        element: <MainLayout />,
+        children: [
+            {path: '/', element: <Home />},
+            {path: '/about', element: <About />}
+        ]
+    },
+    {
+        element: <AuthLayout />,
+        children: [
+            {path: '/login', element: <h1 className="text-fuchsia-500">login</h1>},
+            {path: '/register', element: <h1 className="text-fuchsia-500">register</h1>}
+        ]
     }
 ])
 
