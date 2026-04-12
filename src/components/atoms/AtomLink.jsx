@@ -1,8 +1,8 @@
 import { NavLink } from "react-router"
 
-const AtomLink = ({to = "", children = "", className = ''}) => {
+const AtomLink = ({to = "", children = "", className = '', ...props}) => {
     return(
-        <NavLink to={to} className={className}>
+        <NavLink to={to} className={className} {...props}>
             {children}
         </NavLink>
     )

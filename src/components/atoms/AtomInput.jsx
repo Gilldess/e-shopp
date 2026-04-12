@@ -1,6 +1,6 @@
-const AtomInput = ({className, placeholder, type}) => {
+const AtomInput = ({className, placeholder, type, onChange, name, checked}) => {
     return(
-        <input type={type} className={className} placeholder={placeholder} />
+        <input type={type} className={className} name={name} placeholder={placeholder} onChange={onChange} checked={checked}/>
     )
 }
 

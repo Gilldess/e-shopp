@@ -3,6 +3,9 @@ import MainLayout from "../components/layouts/MainLayout";
 import Home from "../pages/Home";
 import AuthLayout from "../components/layouts/AuthLayout";
 import About from "../pages/About";
+import Shop from "../pages/Shop";
+import Carts from "../pages/Carts";
+import Checkout from "../pages/Checkout";
 
 export const root = createBrowserRouter([
     {
@@ -10,7 +13,10 @@ export const root = createBrowserRouter([
         element: <MainLayout />,
         children: [
             {path: '/', element: <Home />},
-            {path: '/about', element: <About />}
+            {path: '/shop', element: <Shop />},
+            {path: '/about', element: <About />},
+            {path: '/cart', element: <Carts />},
+            {path: '/checkout', element: <Checkout />}
         ]
     },
     {

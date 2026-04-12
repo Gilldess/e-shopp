@@ -1,6 +1,6 @@
 import { configureStore } from "@reduxjs/toolkit"
 import ProductReducer from "./ProductSlice"
-import CardReducer from "./Cardslice"
+import CardReducer from "./CardSlice"
 
 const store =configureStore({
     reducer: {
