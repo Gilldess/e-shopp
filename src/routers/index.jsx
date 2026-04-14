@@ -6,6 +6,7 @@ import About from "../pages/About";
 import Shop from "../pages/Shop";
 import Carts from "../pages/Carts";
 import Checkout from "../pages/Checkout";
+import Order from "../pages/Order";
 
 export const root = createBrowserRouter([
     {
@@ -16,7 +17,8 @@ export const root = createBrowserRouter([
             {path: '/shop', element: <Shop />},
             {path: '/about', element: <About />},
             {path: '/cart', element: <Carts />},
-            {path: '/checkout', element: <Checkout />}
+            {path: '/checkout', element: <Checkout />},
+            {path: '/orderconfig', element: <Order />},
         ]
     },
     {
