@@ -22,6 +22,12 @@ export const dummyData = [
         price: 22.24,
     },
     {
+        id: 3,
+        img: Img,
+        name: "Product 3",
+        price: 14.54,
+    },
+    {
         id: 4,
         img: Img,
         name: "Product 4",

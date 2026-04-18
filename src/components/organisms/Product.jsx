@@ -1,6 +1,7 @@
 import { FaShoppingBag, FaStar } from "react-icons/fa";
 import { useDispatch } from "react-redux";
 import { addCard } from "../../redux/CardSlice";
+import AtomLink from "../atoms/AtomLink";
 
 
 const Product = ({product}) => {
@@ -13,6 +14,7 @@ const Product = ({product}) => {
     }
     const { img, name, price} = product;
     return (
+        <AtomLink to={`/product/${product.id}`}>
         <div className="bg-white p-4 shadow rounded-md relative border transform transition-transform duration-300 hover:scale-105">
             <img src={img} alt="" className="w-full h-48 object-contain mb-4"/>
             <h3 className="text-lg font-semibold">{name}</h3>
@@ -28,6 +30,7 @@ const Product = ({product}) => {
                 <span className="hidden group-hover:block">Add to Cart</span>
             </div>
         </div>
+        </AtomLink>
     )
 }
 
